@@ -23,8 +23,9 @@ import 'package:proximity_sensor/proximity_sensor.dart';
 import 'package:gal/gal.dart';
 import 'memory_db.dart';
 
-const String _groqKey = '';
-const String _picoKey = '';
+// API Keys — 從 .env 或 compile-time 環境變數讀取，不要硬寫
+const String _groqKey = String.fromEnvironment('GROQ_API_KEY', defaultValue: '');
+const String _picoKey = String.fromEnvironment('PICO_ACCESS_KEY', defaultValue: '');
 const String _whisperModel = 'whisper-large-v3-turbo';
 const String _chatModel = 'llama-3.3-70b-versatile';
 // Gemini API Key（填入後：LLM 優先用 Gemini Flash；STT 備援也用 Gemini multimodal）
